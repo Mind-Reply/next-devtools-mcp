@@ -33,7 +33,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.24.3",
+    "@modelcontextprotocol/sdk": "1.26.0",
     "find-process": "2.0.0",
     "pid-port": "2.0.0",
     "undici": "^7.18.2",
@@ -44,7 +44,7 @@
     "@types/node": "^24.7.2",
     "dotenv": "^17.2.3",
     "typescript": "^5.9.2",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.0"
   },
   "packageManager": "pnpm@9.15.9"
 }
